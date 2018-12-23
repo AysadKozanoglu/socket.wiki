@@ -14,7 +14,8 @@ wget -O - https://git.io/fpDRd | bash
 wget -O composer-install.sh "https://git.io/fhJaj" && sh composer-install.sh
 ```
 #### without composer installation
-use the preInstalled script-packkage  from [preInstalled_Source/phpSocketServer_preInstalled.tar.gz](https://github.com/AysadKozanoglu/socket/raw/master/preInstalled_Source/phpSocketServer_preInstalled.tar.gz) after clone the repo
+use the preInstalled script-packkage  from [preInstalled_Source/phpSocketServer_preInstalled.tar.gz](https://github.com/AysadKozanoglu/socket/raw/master/preInstalled_Source/phpSocketServer_preInstalled.tar.gz) 
+
 
 ```
 wget -O phpSocketServer_preInstalled.tar.gz https://git.io/fhJwn
