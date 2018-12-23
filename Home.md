@@ -27,7 +27,7 @@ php server.php
 ```
 
 
-#### with composer install php socket server / client
+#### with composer installation
 ```
 git clone https://github.com/AysadKozanoglu/socket.git
 cd socket
