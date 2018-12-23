@@ -102,6 +102,8 @@ nc 192.168.1.100 2080
 ```
 now you can type anything 
 
+OR 
+
 pipe data from log files to Socket Server
 ```
 tail -f /var/log/syslog | nc <serverip> port
