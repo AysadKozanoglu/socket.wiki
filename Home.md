@@ -25,10 +25,11 @@ composer install
 set serverip port and mode to your usage
 
 ##### server.php Script 
-```
+<pre>
 cd vendor
 vim server.php
-
+</pre>
+```
 <?php
 
 require_once __DIR__ . '/autoload.php';
