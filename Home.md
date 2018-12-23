@@ -106,5 +106,5 @@ OR
 
 pipe data from log files to Socket Server
 ```
-tail -f /var/log/syslog | nc <serverip> port
+tail -f /var/log/*.log | nc <serverip> port
 ```
