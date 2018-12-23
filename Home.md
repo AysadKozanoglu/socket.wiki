@@ -13,6 +13,9 @@ wget -O - https://git.io/fpDRd | bash
 ```
 wget -O composer-install.sh "https://git.io/fhJaj" && sh composer-install.sh
 ```
+#### without composer installation
+use the preinstalled script content from "preInstalled_source/" after clone the repo
+
 
 #### install php socket server / client (composer)
 ```
