@@ -24,6 +24,7 @@ composer install
 #### Start Socket Server
 set serverip port and mode to your usage
 
+##### server.php Script 
 ```
 cd vendor
 vim server.php
