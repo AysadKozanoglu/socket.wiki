@@ -87,6 +87,11 @@ $loop->start();
 
 ```
 
+#### Start Socket Server
+```
+php server.php
+```
+
 #### start the client  to stream data to Socket Server
 examples 
 with nc on shell
