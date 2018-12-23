@@ -22,7 +22,7 @@ wget -O phpSocketServer_preInstalled.tar.gz https://git.io/fhJwn
 tar zxvf phpSocketServer_preInstalled.tar.gz
 cd socket/vendor/
 
-#start socket server
+#start socket server on port 2080
 php server.php
 ```
 
