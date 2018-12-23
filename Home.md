@@ -14,9 +14,9 @@ wget -O - https://git.io/fpDRd | bash
 wget -O composer-install.sh "https://git.io/fhJaj" && sh composer-install.sh
 ```
 
-#### composer install php socket server / client
+#### install php socket server / client (composer)
 ```
-https://github.com/AysadKozanoglu/socket.git
+git clone https://github.com/AysadKozanoglu/socket.git
 cd socket
 composer install
 ```
