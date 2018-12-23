@@ -17,10 +17,12 @@ wget -O composer-install.sh "https://git.io/fhJaj" && sh composer-install.sh
 use the preInstalled script-packkage  from ["PreInstalled-Source/phpSocketServer_preInstalled.tar.gz"](https://github.com/AysadKozanoglu/socket/tree/master/PreInstalled-Source) after clone the repo
 
 ```
-mkdir socket
-cd socket/
-wget -O phpSocketServer_preInstalled.tar.gz https://git.io/fhJwt
+wget -O phpSocketServer_preInstalled.tar.gz https://git.io/fhJwn
 tar zxvf phpSocketServer_preInstalled.tar.gz
+cd socket/vendor/
+
+#start socket server
+php server.php
 ```
 
 
